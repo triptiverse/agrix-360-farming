@@ -1,0 +1,18 @@
+# runtime: nodejs18
+# handlers:
+#   - url: /
+#     static_files: build/index.html
+#     upload: build/index.html
+#   - url: /
+#     static_files: build/.*
+#     upload: build/.*
+
+
+service: agrix360-dashbaord
+runtime: nodejs18
+handlers:
+  - url: /
+    static_files: build/index.html
+    upload: build/index.html
+  - url: /
+    static_dir: build

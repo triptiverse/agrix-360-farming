@@ -1,0 +1,218 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+html,
+body {
+    width: "100%" !important;
+    height: "100%" !important;
+}
+
+$primary_1: #00722a;
+
+
+.astarick {
+    color: red;
+}
+
+.a {
+    color: azure;
+    background-color: blueviolet;
+}
+
+.cancelbtn {
+    margin-left: 1001px;
+    margin-top: -73px;
+}
+
+.close {
+    margin-top: -35px;
+}
+
+.update_button {
+    margin-left: 760px;
+}
+
+.updatebtn {
+    margin-left: 723px;
+    position: absolute;
+}
+.small-input {
+    width: 356px;
+}
+
+.Input_size {
+    width: 383px;
+    margin-left: 83px;
+}
+
+.Input_field {
+    width: 375px;
+    margin-left: 2px;
+}
+
+.Btn {
+    margin-left: 79%;
+    margin-top: 11%;
+    position: sticky;
+}
+
+.farmer-name {
+    margin-top: -14px;
+    position: absolute;
+  }
+  
+.cross-btn {
+    margin-left: -95%;
+    margin-top: -60%;
+    position: sticky;
+}
+
+.close {
+    margin-top: -22px;
+    border: none;
+    background-color: white;
+    font-size: 36px;
+}
+
+
+.input-container {
+    position: relative;
+  }
+  
+  .clear-btn {
+    position: absolute;
+    right: 320px;
+    top: 45px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color:black; 
+    font-weight: bold;
+  }
+
+  
+.left-aligned-input {
+    margin-left: 10px;
+}
+
+.delete-btn {
+    margin-left: 542px;
+}
+
+  
+.sidebar-text {
+    text-decoration: none; 
+}
+
+.bg-header {
+    background-color: whitesmoke;
+}
+
+.bg-headers {
+    background-color: #00722a;
+}
+
+.bg-plot {
+    background-color: #fb6340;
+}
+
+.sidebar-image {
+    width: 13%;
+}
+
+.plotlist-body {
+    width: "100%";
+    height: "100%";
+}
+
+.card-style {
+    background: #FFFFFF;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.21);
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.section {
+    background-color: #00722a;
+    height: 172px;
+}
+
+.card {
+    background: #FFFFFF;
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.21);
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+td {
+    width: 73px;
+    height: 25px;
+    font-family: 'Oxygen';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 15px;
+    color: #222B39;
+}
+
+.input-style {
+    border-radius: 30px;
+}
+
+h3 {
+    font-family: 'Oxygen';
+    font-style: normal;
+}
+
+h1 {
+    font-family: 'Oxygen';
+    font-style: normal;
+}
+
+h2 {
+    font-family: 'Oxygen';
+    font-style: normal;
+}
+
+th {
+    font-family: 'Oxygen';
+    font-style: normal;
+    color: #222B39;
+
+}
+
+tbody>tr:hover>td {
+    background-color: #c5ebcb;
+}
+
+/* Default styles for .section */
+.section {
+    background-color: #00722a;
+    height: 255px;
+}
+
+/* Media query for minimum height of 900px */
+@media (min-height: 900px) {
+    .section {
+        background-color: #00722a;
+        height: 400px;
+    }
+}
+
+/* Media query for minimum height of 1080px */
+@media (min-height: 1080px) {
+    .section {
+        background-color: #00722a;
+        height: 400px;
+    }
+}
+
+/* Media query for minimum height of 1200px */
+@media (min-height: 1200px) {
+    .section {
+        background-color: #00722a;
+        height: 450px;
+    }
+}
+
+.section::-webkit-scrollbar {
+    display: none;
+  }
